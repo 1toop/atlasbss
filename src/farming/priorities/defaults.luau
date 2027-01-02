@@ -1,0 +1,25 @@
+return function()
+	return {
+		"Combo Coconuts",
+		"Showers",
+		"Precise",
+		"Digital Smiley",
+		"Digital Bear Morphs",
+		"Petals",
+		"Digital Tokens",
+		"Puppy Ball",
+		"Coconuts",
+		"Lobs",
+		"Blooms",
+		"Token Link",
+		"Priority Tokens",
+		"Clouds",
+		"Fuzz Bombs",
+		"Bubbles",
+		"Fires",
+		"Triangulate",
+		"Other Tokens",
+		"Leaves",
+		"Flowers",
+	}
+end
